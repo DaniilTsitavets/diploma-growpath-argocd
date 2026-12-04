@@ -1,7 +1,7 @@
 mode: job
 image:
   repository: 056816919483.dkr.ecr.eu-north-1.amazonaws.com/growpath/plant-care
-  tag: "a48b492019ac"
+  tag: "077d5930d21e"
 workingDir: /srv/services/plant-care
 externalSecret:
   key: growpath/plant-care
